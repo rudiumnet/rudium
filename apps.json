@@ -1,23 +1,21 @@
 [
-  {
-    "id": "Cursor Effects",
-    "page": "cursor_effects.html",
-    "name": "Switchyard",
-    "tagline": "Convert anything. Hopefully.",
-    "description": "A modular file converter that brings different formats together in one place.",
-    "longDescription": "Switchyard is a universal file conversion project. The goal is to make it easier to move between formats without hunting down a different tool for every file type.",
-    "category": "Tool",
+    {
+    "id": "cursor-effects",
+    "page": "Cursor-effects.html",
+    "name": "Cursor Effects",
+    "tagline": "Never lose your cursor again",
+    "description": "Find your cursor with one shortcut",
+    "longDescription": "Cursor Effects is a Windows desktop application that transforms your mouse cursor with customizable visual effects, theatrical spotlights, and animated meme pointers. Highlight your cursor, illuminate your screen with realistic-looking stage lighting, or bring memes to life with custom animations and sound effects. Featuring a built-in effect gallery, customizable presets, and a clean modern interface, Cursor Effects makes every cursor interaction a little more interesting.",
+    "category": "App",
     "platforms": [
-      "Windows",
-      "Linux"
+      "Windows"
     ],
-    "status": "In development",
-    "version": "0.3",
-    "icon": "⇄",
+    "status": "Available",
+    "version": "1.0",
+    "icon": "icons/cursor-effects.ico",
     "accent": "#d9f36a",
-    "url": "",
-    "downloadUrl": "",
+    "url": "https://github.com/RudyG111/CursorEffects/tree/main",
+    "downloadUrl": "https://github.com/RudyG111/CursorEffects/releases",
     "featured": true
-  },
-  
+  }
 ]
