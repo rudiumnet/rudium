@@ -1,0 +1,100 @@
+[
+  {
+    "id": "switchyard",
+    "page": "switchyard.html",
+    "name": "Switchyard",
+    "tagline": "Convert anything. Hopefully.",
+    "description": "A modular file converter that brings different formats together in one place.",
+    "longDescription": "Switchyard is a universal file conversion project. The goal is to make it easier to move between formats without hunting down a different tool for every file type.",
+    "category": "Tool",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "status": "In development",
+    "version": "0.3",
+    "icon": "⇄",
+    "accent": "#d9f36a",
+    "url": "",
+    "downloadUrl": "",
+    "featured": true
+  },
+  {
+    "id": "ontime",
+    "page": "ontime.html",
+    "name": "OnTime",
+    "tagline": "A moment, every day.",
+    "description": "A daily photo-sharing concept built around one shared moment.",
+    "longDescription": "OnTime is a social photo app concept. Each day brings a notification and a limited window to capture and share a moment, making posting feel like a daily ritual.",
+    "category": "App",
+    "platforms": [
+      "Android"
+    ],
+    "status": "Concept",
+    "version": "",
+    "icon": "◷",
+    "accent": "#c8e8ff",
+    "url": "",
+    "downloadUrl": "",
+    "featured": true
+  },
+  {
+    "id": "ai-dj",
+    "page": "ai-dj.html",
+    "name": "AI DJ",
+    "tagline": "Let the algorithm take the decks.",
+    "description": "An experimental DJ that analyses tracks and suggests what should play next.",
+    "longDescription": "AI DJ explores how audio analysis and machine learning can help select compatible tracks, plan transitions, and build a continuous mix from a music library.",
+    "category": "Experiment",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "status": "Experimental",
+    "version": "",
+    "icon": "♫",
+    "accent": "#f6d5ef",
+    "url": "",
+    "downloadUrl": "",
+    "featured": false
+  },
+  {
+    "id": "stream-overlay",
+    "page": "stream-overlay.html",
+    "name": "RudyG Stream Overlay",
+    "tagline": "Your stream, your control room.",
+    "description": "A custom streaming overlay and control center for live broadcasts.",
+    "longDescription": "A collection of streaming visuals and control tools, including an overlay, now-playing area, alerts, and a separate control center.",
+    "category": "Tool",
+    "platforms": [
+      "Windows",
+      "Browser"
+    ],
+    "status": "Project",
+    "version": "",
+    "icon": "▣",
+    "accent": "#d9e0ff",
+    "url": "",
+    "downloadUrl": "",
+    "featured": false
+  },
+  {
+    "id": "undertale-magyarul",
+    "page": "undertale-magyarul.html",
+    "name": "Undertale Magyarul",
+    "tagline": "A familiar story, in Hungarian.",
+    "description": "A fan-made Hungarian translation project and its supporting tools.",
+    "longDescription": "A project focused on bringing Undertale to Hungarian-speaking players, with tooling built to work with the game's text resources.",
+    "category": "Project",
+    "platforms": [
+      "Windows"
+    ],
+    "status": "Open source",
+    "version": "",
+    "icon": "✳",
+    "accent": "#ffe3b7",
+    "url": "https://gitea.roberd.me/RudiG111/undertale-magyarul",
+    "downloadUrl": "",
+    "featured": false
+  }
+]
