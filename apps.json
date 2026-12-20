@@ -1,5 +1,24 @@
 [
     {
+    "id": "switchyard",
+    "page": "switchyard.html",
+    "name": "Switchyard",
+    "tagline": "One converter. A whole lot of formats.",
+    "description": "A modular universal file converter for images, audio, video, documents, archives and more.",
+    "longDescription": "Switchyard brings a wide range of file conversions together in one modular tool. It detects files by their actual contents, finds valid output formats, explains potential quality or structure loss, and verifies converted files before saving them.",
+    "category": "Tool",
+    "platforms": [
+      "Windows"
+    ],
+    "status": "Beta",
+    "version": "0.4",
+    "icon": "switchyard.ico",
+    "accent": "#d9f36a",
+    "url": "https://github.com/rudiumnet/Switchyard",
+    "downloadUrl": "https://github.com/rudiumnet/Switchyard/releases/download/beta/Switchyard.exe",
+    "featured": true
+  },
+    {
     "id": "cursor-effects",
     "page": "Cursor-effects.html",
     "name": "Cursor Effects",
