@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NovaTube is a YouTube-inspired video platform interface concept with custom home, channel and video experiences.">
+<meta name="theme-color" content="#101114">
+<title>NovaTube — Rudium</title>
+<link rel="icon" href="rudium.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f4;color:#20211f;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.shell{width:min(960px,calc(100% - 36px));margin:auto}
+a{color:inherit;text-decoration:none}
+header{height:68px;border-bottom:1px solid #e4e5df}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:850;font-size:20px;letter-spacing:-.7px}
+.brand span{color:#a6c936}
+.back{font-size:11px;color:#777a73}
+main{padding:42px 0 76px}
+.hero{position:relative;overflow:hidden;padding:38px;border:1px solid #e4e5df;border-radius:17px;background:#fff}
+.hero:after{content:"";position:absolute;width:330px;height:330px;border-radius:50%;right:-110px;top:-155px;background:#ff202b;opacity:.12}
+.mark{position:relative;z-index:1;display:grid;place-items:center;width:58px;height:58px;border-radius:15px;background:#101114;overflow:hidden}
+.mark img{display:block;width:100%;height:100%;object-fit:contain}
+.category{position:relative;z-index:1;margin:25px 0 8px;color:#777a73;font-size:10px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}
+h1{position:relative;z-index:1;margin:0;font-size:clamp(42px,8vw,68px);letter-spacing:-3.8px;line-height:1}
+h1 span{color:#ff202b}
+.tagline{position:relative;z-index:1;margin:13px 0 0;color:#6d7068;font-size:17px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:23px}
+.meta span{padding:7px 11px;border:1px solid #e4e5df;border-radius:30px;color:#777a73;font-size:10px}
+.content{display:grid;grid-template-columns:1.2fr .8fr;gap:34px;padding:38px 4px}
+.content h2,.features h2{margin:0 0 12px;font-size:20px;letter-spacing:-.5px}
+.content p{margin:0;color:#686b63;font-size:13px;line-height:1.85}
+.note{padding:19px;border:1px solid #e4e5df;border-radius:12px;background:#fff}
+.note strong{display:block;margin-bottom:8px;font-size:12px}
+.note p{font-size:11px;line-height:1.7}
+.features{padding:0 4px 38px}
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.feature{padding:18px;border:1px solid #e4e5df;border-radius:11px;background:#fff}
+.feature .num{color:#ff202b;font-size:10px;font-weight:800;letter-spacing:1px}
+.feature h3{margin:9px 0 6px;font-size:13px}
+.feature p{margin:0;color:#777a73;font-size:11px;line-height:1.7}
+.formats{margin:0 4px 38px;padding:22px;border:1px solid #e4e5df;border-radius:12px;background:#fff}
+.formats h2{margin:0 0 10px;font-size:18px}
+.formats p{margin:0;color:#777a73;font-size:12px;line-height:1.8}
+.format-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.format-tags span{padding:6px 9px;border-radius:5px;background:#f0f1eb;color:#55584f;font-size:10px}
+footer{border-top:1px solid #e4e5df;padding:20px 0;color:#777a73;font-size:10px}
+@media(max-width:650px){.shell{width:calc(100% - 28px)}main{padding-top:27px}.hero{padding:25px}.content{grid-template-columns:1fr;gap:16px;padding:28px 2px}.feature-grid{grid-template-columns:1fr}.formats{margin-left:2px;margin-right:2px}h1{letter-spacing:-2.5px}}
+</style>
+</head>
+<body>
+<header><div class="shell nav"><a class="brand" href="index.html">rudium<span>●</span></a><a class="back" href="index.html">← All projects</a></div></header>
+<main class="shell">
+<section class="hero">
+<div class="mark"><img src="novatube.ico" alt="NovaTube icon"></div>
+<p class="category">Video platform concept · Interface project</p>
+<h1>Nova<span>Tube</span></h1>
+<p class="tagline">A familiar way to watch. A different way to explore.</p>
+<div class="meta"><span>Concept</span><span>Web interface</span><span>Video platform</span></div>
+</section>
+<section class="content">
+<div><h2>A video platform with its own identity.</h2><p>NovaTube is a YouTube-inspired interface project exploring how a familiar video platform could feel with a more distinctive visual language. It includes a custom home experience, channel pages and individual video pages, with a focus on making each part feel like a coherent product rather than a reskinned default layout.</p></div>
+<aside class="note"><strong>Designed as a complete experience</strong><p>The project treats browsing, discovering a creator and watching a video as separate experiences, each with its own layout and controls. Its visual identity uses a dark interface with a sharp red accent.</p></aside>
+</section>
+<section class="features">
+<h2>Three parts of the experience.</h2>
+<div class="feature-grid">
+<article class="feature"><span class="num">01 / DISCOVER</span><h3>A custom home page</h3><p>A video discovery layout with a clear content hierarchy, navigation and browsing sections.</p></article>
+<article class="feature"><span class="num">02 / CHANNELS</span><h3>Creator-focused pages</h3><p>Channel banners, avatars, verification, subscriber and video counts, social links, tabs and featured content.</p></article>
+<article class="feature"><span class="num">03 / WATCH</span><h3>A distinctive video page</h3><p>A dedicated viewing layout for the player, video details, channel actions, descriptions, comments and recommendations.</p></article>
+<article class="feature"><span class="num">04 / PLAYER</span><h3>More control over playback</h3><p>A custom player concept with theater mode, keyboard shortcuts, a mini-player, a customizable queue and a chapter-aware timeline.</p></article>
+</div>
+</section>
+<section class="formats">
+<h2>Red, dark and unmistakably NovaTube</h2>
+<p>The visual direction pairs a near-black interface with a vivid red accent and a custom play-inspired brand mark. The goal is to preserve the familiarity of a video platform while giving the home, channel and watch pages a more considered and recognizable design.</p>
+<div class="format-tags"><span>Custom home page</span><span>Channel pages</span><span>Video pages</span><span>Custom player</span><span>Theater mode</span><span>Mini-player</span><span>Queue controls</span></div>
+</section>
+</main>
+<footer class="shell">© 2026 Rudium · Made by Rudy</footer>
+</body>
+</html>
