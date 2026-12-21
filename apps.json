@@ -1,5 +1,24 @@
 [
     {
+    "id": "novatube",
+    "page": "novatube.html",
+    "name": "NovaTube",
+    "tagline": "A familiar way to watch. A different way to explore.",
+    "description": "A YouTube-inspired video platform interface with custom home, channel and video experiences.",
+    "longDescription": "NovaTube is a video platform interface concept with a distinctive red-and-dark identity. It explores custom home, channel and video pages, plus a dedicated player with theater mode, keyboard shortcuts, a mini-player, a customizable queue and chapter-aware timeline.",
+    "category": "Project",
+    "platforms": [
+      "Web"
+    ],
+    "status": "Concept",
+    "version": "",
+    "icon": "novatube.ico",
+    "accent": "#ff202b",
+    "url": "",
+    "downloadUrl": "",
+    "featured": true
+  },
+    {
     "id": "clearview",
     "page": "clearview.html",
     "name": "Clearview",
