@@ -1,5 +1,82 @@
 [
-    {
+  {
+    "id": "cursor-effects",
+    "page": "Cursor-effects.html",
+    "name": "Cursor Effects",
+    "tagline": "Make your cursor impossible to miss.",
+    "description": "Custom cursor effects, screen spotlights and animated meme pointers for Windows.",
+    "longDescription": "A Windows desktop application with Spotlight, Ring, Crosshair, Target and Stage Spotlight effects, customizable settings, a meme gallery, animated image pointers, optional sound effects, a system tray and cursor recovery tools.",
+    "category": "App",
+    "platforms": [
+      "Windows 10",
+      "Windows 11"
+    ],
+    "status": "Available",
+    "version": "1.0",
+    "icon": "◎",
+    "accent": "#d9f36a",
+    "url": "https://github.com/rudiumnet/CursorEffects",
+    "downloadUrl": "https://github.com/rudiumnet/CursorEffects/releases",
+    "featured": true
+  },
+  {
+    "id": "clearview",
+    "page": "clearview.html",
+    "name": "Clearview",
+    "tagline": "A clearer space to get things done.",
+    "description": "A focused Windows browser with temporary sessions and a built-in link collector.",
+    "longDescription": "Clearview is a minimalist desktop browser designed to reduce distractions. It keeps browsing data temporary, avoids saving passwords, disables downloads, and includes a Link Collector that can export saved links as TXT or CSV or copy them to the clipboard.",
+    "category": "App",
+    "platforms": [
+      "Windows"
+    ],
+    "status": "Available",
+    "version": "v1",
+    "icon": "clearview.ico",
+    "accent": "#d9f36a",
+    "url": "https://github.com/rudiumnet/clearview",
+    "downloadUrl": "https://github.com/rudiumnet/clearview/releases/download/v1/Clearview.exe",
+    "featured": true
+  },
+  {
+    "id": "novatube",
+    "page": "novatube.html",
+    "name": "NovaTube",
+    "tagline": "A familiar way to watch. A different way to explore.",
+    "description": "A YouTube-inspired video platform interface with custom home, channel and video experiences.",
+    "longDescription": "NovaTube is a video platform interface concept with a distinctive red-and-dark identity. It explores custom home, channel and video pages, plus a dedicated player with theater mode, keyboard shortcuts, a mini-player, a customizable queue and chapter-aware timeline.",
+    "category": "Project",
+    "platforms": [
+      "Web"
+    ],
+    "status": "Available",
+    "version": "",
+    "icon": "novatube.ico",
+    "accent": "#ff202b",
+    "url": "",
+    "downloadUrl": "",
+    "featured": true
+  },
+  {
+    "id": "switchyard",
+    "page": "switchyard.html",
+    "name": "Switchyard",
+    "tagline": "One converter. A whole lot of formats.",
+    "description": "A modular universal file converter for images, audio, video, documents, archives and more.",
+    "longDescription": "Switchyard brings a wide range of file conversions together in one modular tool. It detects files by their actual contents, finds valid output formats, explains potential quality or structure loss, and verifies converted files before saving them.",
+    "category": "Tool",
+    "platforms": [
+      "Windows"
+    ],
+    "status": "Beta",
+    "version": "0.4",
+    "icon": "⇄",
+    "accent": "#d9f36a",
+    "url": "https://github.com/rudiumnet/Switchyard",
+    "downloadUrl": "https://github.com/rudiumnet/Switchyard/releases/download/beta/Switchyard.exe",
+    "featured": true
+  },
+  {
     "name": "Desktop Aura",
     "description": "A free Windows desktop customization platform with interactive widgets and animated ambient effects.",
     "icon": "desktop_aura.ico",
@@ -24,81 +101,5 @@
     "accent": "#ff6b7a",
     "featured": true,
     "url": "swipetune.html"
-  },
-    {
-    "id": "novatube",
-    "page": "novatube.html",
-    "name": "NovaTube",
-    "tagline": "A familiar way to watch. A different way to explore.",
-    "description": "A YouTube-inspired video platform interface with custom home, channel and video experiences.",
-    "longDescription": "NovaTube is a video platform interface concept with a distinctive red-and-dark identity. It explores custom home, channel and video pages, plus a dedicated player with theater mode, keyboard shortcuts, a mini-player, a customizable queue and chapter-aware timeline.",
-    "category": "Project",
-    "platforms": [
-      "Web"
-    ],
-    "status": "Concept",
-    "version": "",
-    "icon": "novatube.ico",
-    "accent": "#ff202b",
-    "url": "",
-    "downloadUrl": "",
-    "featured": true
-  },
-    {
-    "id": "clearview",
-    "page": "clearview.html",
-    "name": "Clearview",
-    "tagline": "A clearer space to get things done.",
-    "description": "A focused Windows browser with temporary sessions and a built-in link collector.",
-    "longDescription": "Clearview is a minimalist desktop browser designed to reduce distractions. It keeps browsing data temporary, avoids saving passwords, disables downloads, and includes a Link Collector that can export saved links as TXT or CSV or copy them to the clipboard.",
-    "category": "App",
-    "platforms": [
-      "Windows"
-    ],
-    "status": "Available",
-    "version": "v1",
-    "icon": "clearview.ico",
-    "accent": "#d9f36a",
-    "url": "https://github.com/rudiumnet/clearview",
-    "downloadUrl": "https://github.com/rudiumnet/clearview/releases/download/v1/Clearview.exe",
-    "featured": true
-  },
-    {
-    "id": "switchyard",
-    "page": "switchyard.html",
-    "name": "Switchyard",
-    "tagline": "One converter. A whole lot of formats.",
-    "description": "A modular universal file converter for images, audio, video, documents, archives and more.",
-    "longDescription": "Switchyard brings a wide range of file conversions together in one modular tool. It detects files by their actual contents, finds valid output formats, explains potential quality or structure loss, and verifies converted files before saving them.",
-    "category": "Tool",
-    "platforms": [
-      "Windows"
-    ],
-    "status": "Beta",
-    "version": "0.4",
-    "icon": "switchyard.ico",
-    "accent": "#d9f36a",
-    "url": "https://github.com/rudiumnet/Switchyard",
-    "downloadUrl": "https://github.com/rudiumnet/Switchyard/releases/download/beta/Switchyard.exe",
-    "featured": true
-  },
-    {
-    "id": "cursor-effects",
-    "page": "Cursor-effects.html",
-    "name": "Cursor Effects",
-    "tagline": "Never lose your cursor again",
-    "description": "Find your cursor with one shortcut",
-    "longDescription": "Cursor Effects is a Windows desktop application that transforms your mouse cursor with customizable visual effects, theatrical spotlights, and animated meme pointers. Highlight your cursor, illuminate your screen with realistic-looking stage lighting, or bring memes to life with custom animations and sound effects. Featuring a built-in effect gallery, customizable presets, and a clean modern interface, Cursor Effects makes every cursor interaction a little more interesting.",
-    "category": "App",
-    "platforms": [
-      "Windows"
-    ],
-    "status": "Available",
-    "version": "1.0",
-    "icon": "cursor_effects.ico",
-    "accent": "#d9f36a",
-    "url": "https://github.com/RudyG111/CursorEffects/tree/main",
-    "downloadUrl": "https://github.com/RudyG111/CursorEffects/releases",
-    "featured": true
   }
 ]
