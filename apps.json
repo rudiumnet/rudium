@@ -87,7 +87,9 @@
     "status": "Free",
     "accent": "#9b8cff",
     "featured": true,
-    "url": "desktop-aura.html"
+    "page": "desktop-aura.html"
+    "url" : "https://github.com/rudiumnet/Desktop-Aura"
+    "downloadUrl" : "https://github.com/rudiumnet/Desktop-Aura/releases/download/beta/DesktopAura.exe"
   },
   {
     "name": "SwipeTune",
@@ -97,9 +99,11 @@
     "platforms": [
       "Windows"
     ],
-    "status": "Concept",
+    "status": "Available",
     "accent": "#ff6b7a",
     "featured": true,
-    "url": "swipetune.html"
+    "page" : "swipetune.html"
+    "url" : "https://github.com/rudiumnet/swipetune"
+    "downloadUrl" : "https://github.com/rudiumnet/swipetune/releases/download/V1/SwipeTune.exe"
   }
 ]
