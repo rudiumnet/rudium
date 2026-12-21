@@ -1,5 +1,31 @@
 [
     {
+    "name": "Desktop Aura",
+    "description": "A free Windows desktop customization platform with interactive widgets and animated ambient effects.",
+    "icon": "desktop_aura.ico",
+    "category": "Desktop",
+    "platforms": [
+      "Windows"
+    ],
+    "status": "Free",
+    "accent": "#9b8cff",
+    "featured": true,
+    "url": "desktop-aura.html"
+  },
+  {
+    "name": "SwipeTune",
+    "description": "A Tinder-style local music manager: preview tracks, then keep, skip, or delete.",
+    "icon": "swipetune.ico",
+    "category": "Music",
+    "platforms": [
+      "Windows"
+    ],
+    "status": "Concept",
+    "accent": "#ff6b7a",
+    "featured": true,
+    "url": "swipetune.html"
+  },
+    {
     "id": "novatube",
     "page": "novatube.html",
     "name": "NovaTube",
