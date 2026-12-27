@@ -53,8 +53,8 @@
     "version": "v1",
     "icon": "novatube.ico",
     "accent": "#ff202b",
-    "url": "",
-    "downloadUrl": "",
+    "url": "https://github.com/rudiumnet/novatube",
+    "downloadUrl": "https://github.com/rudiumnet/novatube/releases/download/V1/NovaTube.exe",
     "featured": true
   },
   {
@@ -77,33 +77,35 @@
     "featured": true
   },
   {
+    "id": "desktop-aura",
     "name": "Desktop Aura",
     "description": "A free Windows desktop customization platform with interactive widgets and animated ambient effects.",
     "icon": "desktop_aura.ico",
-    "category": "Desktop",
+    "category": "App",
     "platforms": [
       "Windows"
     ],
     "status": "Free",
     "accent": "#9b8cff",
     "featured": true,
-    "page": "desktop-aura.html"
-    "url" : "https://github.com/rudiumnet/Desktop-Aura"
-    "downloadUrl" : "https://github.com/rudiumnet/Desktop-Aura/releases/download/beta/DesktopAura.exe"
+    "page": "desktop-aura.html",
+    "url": "https://github.com/rudiumnet/Desktop-Aura",
+    "downloadUrl": "https://github.com/rudiumnet/Desktop-Aura/releases/download/beta/DesktopAura.exe"
   },
   {
+    "id": "swipetune",
     "name": "SwipeTune",
     "description": "A Tinder-style local music manager: preview tracks, then keep, skip, or delete.",
     "icon": "swipetune.ico",
-    "category": "Music",
+    "category": "App",
     "platforms": [
       "Windows"
     ],
     "status": "Available",
     "accent": "#ff6b7a",
     "featured": true,
-    "page" : "swipetune.html"
-    "url" : "https://github.com/rudiumnet/swipetune"
-    "downloadUrl" : "https://github.com/rudiumnet/swipetune/releases/download/V1/SwipeTune.exe"
+    "page": "swipetune.html",
+    "url": "https://github.com/rudiumnet/swipetune",
+    "downloadUrl": "https://github.com/rudiumnet/swipetune/releases/download/V1/SwipeTune.exe"
   }
 ]
